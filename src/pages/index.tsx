@@ -293,7 +293,7 @@ export default function Home() {
               ✨ Projects
             </span>
             <h2 className="mt-3 text-4xl font-semibold tracking-tight tracking-tighter xl:text-4xl">
-              SQLQuerryAssist
+              SQLQueryAssist
               <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
                 The goal of the SQLQueryAssist was to let users query their databases using natural language. It utilized a large language model to analyze the users database, so that it could convert data requests into SQL queries, which were then executed, returning the requested data, all using natural language.
               </p>
