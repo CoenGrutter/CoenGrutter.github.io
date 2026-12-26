@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-23T15:41:17.769Z",
+  "updatedAt": "2026-12-26T15:15:48.205Z",
   "player": {
     "handle": "Coen-_-",
     "platform": "epic",
     "season": 39
   },
   "lifetime": {
-    "wins": 6609,
-    "goals": 23372,
-    "mVPs": 1921,
-    "saves": 20279,
-    "assists": 4536,
-    "shots": 42646,
-    "goalShotRatio": 54.80467101252169
+    "wins": 6637,
+    "goals": 23435,
+    "mVPs": 1932,
+    "saves": 20341,
+    "assists": 4549,
+    "shots": 42781,
+    "goalShotRatio": 54.778990673429796
   },
   "playlists": {
     "0": {
       "id": 0,
       "name": "Casual",
       "season": 39,
-      "rating": 916,
-      "percentile": 26,
+      "rating": 1058,
+      "percentile": 46,
       "tier": "Unranked",
       "division": "Division I",
       "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-0.png",
@@ -44,18 +44,18 @@
       "id": 10,
       "name": "Ranked Duel 1v1",
       "season": 39,
-      "rating": 829,
-      "percentile": 87,
+      "rating": 817,
+      "percentile": 85,
       "tier": "Diamond I",
-      "division": "Division II",
+      "division": "Division I",
       "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-13.png",
-      "deltaUp": 9,
-      "deltaDown": 9,
+      "deltaUp": 2,
+      "deltaDown": 2,
       "peakRating": 829,
-      "matchesPlayed": 19,
+      "matchesPlayed": 26,
       "streak": {
         "type": "loss",
-        "value": 4
+        "value": 3
       },
       "allTimePeak": {
         "rating": 1072,
@@ -69,18 +69,18 @@
       "id": 11,
       "name": "Ranked Doubles 2v2",
       "season": 39,
-      "rating": 1405,
-      "percentile": 91,
+      "rating": 1392,
+      "percentile": 90,
       "tier": "Champion III",
-      "division": "Division IV",
+      "division": "Division III",
       "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-18.png",
-      "deltaUp": 15,
-      "deltaDown": 3,
+      "deltaUp": 10,
+      "deltaDown": 20,
       "peakRating": 1405,
-      "matchesPlayed": 16,
+      "matchesPlayed": 17,
       "streak": {
         "type": "loss",
-        "value": 2
+        "value": 3
       },
       "allTimePeak": {
         "rating": 1617,
@@ -149,8 +149,8 @@
       "tier": "Champion II",
       "division": "Division II",
       "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-17.png",
-      "deltaUp": 4,
-      "deltaDown": null,
+      "deltaUp": 7,
+      "deltaDown": 9,
       "peakRating": null,
       "matchesPlayed": 0,
       "streak": {
@@ -219,15 +219,15 @@
       "id": 34,
       "name": "Tournament Matches",
       "season": 39,
-      "rating": 1421,
-      "percentile": 91,
-      "tier": "Champion III",
-      "division": "Division IV",
-      "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s4-18.png",
-      "deltaUp": 1,
-      "deltaDown": 19,
-      "peakRating": 1421,
-      "matchesPlayed": 4,
+      "rating": 1462,
+      "percentile": 93,
+      "tier": "Grand Champion I",
+      "division": "Division II",
+      "iconUrl": "https://trackercdn.com/cdn/tracker.gg/rocket-league/ranks/s15rank19.png",
+      "deltaUp": 36,
+      "deltaDown": 2,
+      "peakRating": 1462,
+      "matchesPlayed": 8,
       "streak": {
         "type": "loss",
         "value": 1
@@ -494,6 +494,12 @@
       {
         "t": "2026-12-23T00:00:00.000Z",
         "rating": 916,
+        "tier": "Unranked",
+        "division": "Division I"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 1058,
         "tier": "Unranked",
         "division": "Division I"
       }
@@ -984,6 +990,12 @@
         "rating": 829,
         "tier": "Diamond I",
         "division": "Division II"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 817,
+        "tier": "Diamond I",
+        "division": "Division I"
       }
     ],
     "11": [
@@ -1472,6 +1484,12 @@
         "rating": 1405,
         "tier": "Champion III",
         "division": "Division IV"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 1392,
+        "tier": "Champion III",
+        "division": "Division III"
       }
     ],
     "13": [
@@ -1957,6 +1975,12 @@
       },
       {
         "t": "2026-12-23T00:00:00.000Z",
+        "rating": 1247,
+        "tier": "Champion II",
+        "division": "Division II"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
         "rating": 1247,
         "tier": "Champion II",
         "division": "Division II"
@@ -2448,6 +2472,12 @@
         "rating": 763,
         "tier": "Platinum III",
         "division": "Division IV"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 763,
+        "tier": "Platinum III",
+        "division": "Division IV"
       }
     ],
     "28": [
@@ -2933,6 +2963,12 @@
       },
       {
         "t": "2026-12-23T00:00:00.000Z",
+        "rating": 1071,
+        "tier": "Champion II",
+        "division": "Division II"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
         "rating": 1071,
         "tier": "Champion II",
         "division": "Division II"
@@ -3424,6 +3460,12 @@
         "rating": 401,
         "tier": "Silver III",
         "division": "Division II"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 401,
+        "tier": "Silver III",
+        "division": "Division II"
       }
     ],
     "30": [
@@ -3912,6 +3954,12 @@
         "rating": 771,
         "tier": "Platinum III",
         "division": "Division IV"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 771,
+        "tier": "Platinum III",
+        "division": "Division IV"
       }
     ],
     "34": [
@@ -4316,6 +4364,12 @@
         "rating": 1421,
         "tier": "Champion III",
         "division": "Division IV"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 1462,
+        "tier": "Grand Champion I",
+        "division": "Division II"
       }
     ],
     "61": [
@@ -4801,6 +4855,12 @@
       },
       {
         "t": "2026-12-23T00:00:00.000Z",
+        "rating": 901,
+        "tier": "Diamond III",
+        "division": "Division III"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
         "rating": 901,
         "tier": "Diamond III",
         "division": "Division III"
@@ -5244,6 +5304,12 @@
         "rating": 777,
         "tier": "Platinum III",
         "division": "Division IV"
+      },
+      {
+        "t": "2026-12-26T00:00:00.000Z",
+        "rating": 777,
+        "tier": "Platinum III",
+        "division": "Division IV"
       }
     ]
   },
@@ -5259,8 +5325,8 @@
       {
         "tier": "Bronze I",
         "division": 1,
-        "min": 116,
-        "max": 125
+        "min": 115,
+        "max": 126
       },
       {
         "tier": "Bronze I",
@@ -5283,13 +5349,13 @@
       {
         "tier": "Bronze II",
         "division": 1,
-        "min": 160,
+        "min": 163,
         "max": 176
       },
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 179,
+        "min": 181,
         "max": 195
       },
       {
@@ -5301,14 +5367,14 @@
       {
         "tier": "Bronze III",
         "division": 0,
-        "min": 215,
+        "min": 207,
         "max": 218
       },
       {
         "tier": "Bronze III",
         "division": 1,
         "min": 224,
-        "max": 237
+        "max": 236
       },
       {
         "tier": "Bronze III",
@@ -5331,14 +5397,14 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 281,
+        "min": 280,
         "max": 297
       },
       {
         "tier": "Silver I",
         "division": 2,
-        "min": 300,
-        "max": 312
+        "min": 299,
+        "max": 315
       },
       {
         "tier": "Silver I",
@@ -5362,13 +5428,13 @@
         "tier": "Silver II",
         "division": 2,
         "min": 358,
-        "max": 375
+        "max": 376
       },
       {
         "tier": "Silver II",
         "division": 3,
         "min": 377,
-        "max": 393
+        "max": 394
       },
       {
         "tier": "Silver III",
@@ -5379,7 +5445,7 @@
       {
         "tier": "Silver III",
         "division": 1,
-        "min": 400,
+        "min": 399,
         "max": 417
       },
       {
@@ -5403,7 +5469,7 @@
       {
         "tier": "Gold I",
         "division": 1,
-        "min": 460,
+        "min": 459,
         "max": 477
       },
       {
@@ -5427,7 +5493,7 @@
       {
         "tier": "Gold II",
         "division": 1,
-        "min": 520,
+        "min": 519,
         "max": 537
       },
       {
@@ -5482,7 +5548,7 @@
         "tier": "Platinum I",
         "division": 2,
         "min": 658,
-        "max": 675
+        "max": 676
       },
       {
         "tier": "Platinum I",
@@ -5536,7 +5602,7 @@
         "tier": "Platinum III",
         "division": 3,
         "min": 797,
-        "max": 811
+        "max": 809
       },
       {
         "tier": "Diamond I",
@@ -5547,7 +5613,7 @@
       {
         "tier": "Diamond I",
         "division": 1,
-        "min": 820,
+        "min": 819,
         "max": 837
       },
       {
@@ -5572,7 +5638,7 @@
         "tier": "Diamond II",
         "division": 1,
         "min": 880,
-        "max": 896
+        "max": 897
       },
       {
         "tier": "Diamond II",
@@ -5656,7 +5722,7 @@
         "tier": "Champion II",
         "division": 3,
         "min": 1097,
-        "max": 1109
+        "max": 1104
       },
       {
         "tier": "Champion III",
@@ -5680,7 +5746,7 @@
         "tier": "Champion III",
         "division": 3,
         "min": 1157,
-        "max": 1168
+        "max": 1163
       },
       {
         "tier": "Grand Champion I",
@@ -5715,14 +5781,14 @@
       {
         "tier": "Grand Champion II",
         "division": 1,
-        "min": 1243,
-        "max": 1257
+        "min": 1240,
+        "max": 1254
       },
       {
         "tier": "Grand Champion II",
         "division": 2,
         "min": 1258,
-        "max": 1274
+        "max": 1268
       },
       {
         "tier": "Grand Champion II",
@@ -5751,7 +5817,7 @@
       {
         "tier": "Grand Champion III",
         "division": 3,
-        "min": 1338,
+        "min": 1337,
         "max": 1352
       },
       {
@@ -5771,7 +5837,7 @@
       {
         "tier": "Bronze I",
         "division": 1,
-        "min": 120,
+        "min": 126,
         "max": 137
       },
       {
@@ -5784,12 +5850,12 @@
         "tier": "Bronze I",
         "division": 3,
         "min": 157,
-        "max": 173
+        "max": 171
       },
       {
         "tier": "Bronze II",
         "division": 0,
-        "min": 175,
+        "min": 169,
         "max": 178
       },
       {
@@ -5825,14 +5891,14 @@
       {
         "tier": "Bronze III",
         "division": 2,
-        "min": 258,
-        "max": 276
+        "min": 260,
+        "max": 274
       },
       {
         "tier": "Bronze III",
         "division": 3,
         "min": 277,
-        "max": 294
+        "max": 289
       },
       {
         "tier": "Silver I",
@@ -5843,13 +5909,13 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 305,
+        "min": 300,
         "max": 317
       },
       {
         "tier": "Silver I",
         "division": 2,
-        "min": 323,
+        "min": 319,
         "max": 335
       },
       {
@@ -5867,7 +5933,7 @@
       {
         "tier": "Silver II",
         "division": 1,
-        "min": 365,
+        "min": 360,
         "max": 377
       },
       {
@@ -5880,7 +5946,7 @@
         "tier": "Silver II",
         "division": 3,
         "min": 397,
-        "max": 410
+        "max": 411
       },
       {
         "tier": "Silver III",
@@ -5904,12 +5970,12 @@
         "tier": "Silver III",
         "division": 3,
         "min": 457,
-        "max": 473
+        "max": 463
       },
       {
         "tier": "Gold I",
         "division": 0,
-        "min": 475,
+        "min": 474,
         "max": 478
       },
       {
@@ -5928,7 +5994,7 @@
         "tier": "Gold I",
         "division": 3,
         "min": 517,
-        "max": 531
+        "max": 526
       },
       {
         "tier": "Gold II",
@@ -5939,7 +6005,7 @@
       {
         "tier": "Gold II",
         "division": 1,
-        "min": 542,
+        "min": 540,
         "max": 557
       },
       {
@@ -5969,14 +6035,14 @@
       {
         "tier": "Gold III",
         "division": 2,
-        "min": 620,
-        "max": 635
+        "min": 618,
+        "max": 636
       },
       {
         "tier": "Gold III",
         "division": 3,
         "min": 637,
-        "max": 651
+        "max": 643
       },
       {
         "tier": "Platinum I",
@@ -6000,7 +6066,7 @@
         "tier": "Platinum I",
         "division": 3,
         "min": 697,
-        "max": 704
+        "max": 705
       },
       {
         "tier": "Platinum II",
@@ -6048,7 +6114,7 @@
         "tier": "Platinum III",
         "division": 3,
         "min": 817,
-        "max": 824
+        "max": 825
       },
       {
         "tier": "Diamond I",
@@ -6113,7 +6179,7 @@
       {
         "tier": "Diamond III",
         "division": 2,
-        "min": 1031,
+        "min": 1028,
         "max": 1049
       },
       {
@@ -6186,7 +6252,7 @@
         "tier": "Champion III",
         "division": 2,
         "min": 1372,
-        "max": 1394
+        "max": 1395
       },
       {
         "tier": "Champion III",
@@ -6209,8 +6275,8 @@
       {
         "tier": "Grand Champion I",
         "division": 2,
-        "min": 1502,
-        "max": 1525
+        "min": 1498,
+        "max": 1527
       },
       {
         "tier": "Grand Champion I",
@@ -6252,7 +6318,7 @@
         "tier": "Grand Champion III",
         "division": 1,
         "min": 1744,
-        "max": 1767
+        "max": 1774
       },
       {
         "tier": "Grand Champion III",
@@ -6270,7 +6336,7 @@
         "tier": "Supersonic Legend",
         "division": 0,
         "min": 1867,
-        "max": 1933
+        "max": 1945
       }
     ],
     "13": [
@@ -6283,19 +6349,19 @@
       {
         "tier": "Bronze I",
         "division": 1,
-        "min": 123,
-        "max": 133
+        "min": 121,
+        "max": 135
       },
       {
         "tier": "Bronze I",
         "division": 2,
-        "min": 149,
+        "min": 140,
         "max": 156
       },
       {
         "tier": "Bronze I",
         "division": 3,
-        "min": 158,
+        "min": 157,
         "max": 174
       },
       {
@@ -6313,8 +6379,8 @@
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 201,
-        "max": 215
+        "min": 199,
+        "max": 216
       },
       {
         "tier": "Bronze II",
@@ -6355,13 +6421,13 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 302,
+        "min": 301,
         "max": 317
       },
       {
         "tier": "Silver I",
         "division": 2,
-        "min": 326,
+        "min": 319,
         "max": 335
       },
       {
@@ -6385,8 +6451,8 @@
       {
         "tier": "Silver II",
         "division": 2,
-        "min": 381,
-        "max": 395
+        "min": 378,
+        "max": 396
       },
       {
         "tier": "Silver II",
@@ -6410,7 +6476,7 @@
         "tier": "Silver III",
         "division": 2,
         "min": 438,
-        "max": 455
+        "max": 456
       },
       {
         "tier": "Silver III",
@@ -6427,7 +6493,7 @@
       {
         "tier": "Gold I",
         "division": 1,
-        "min": 480,
+        "min": 479,
         "max": 497
       },
       {
@@ -6530,13 +6596,13 @@
         "tier": "Platinum II",
         "division": 2,
         "min": 738,
-        "max": 755
+        "max": 756
       },
       {
         "tier": "Platinum II",
         "division": 3,
         "min": 757,
-        "max": 768
+        "max": 764
       },
       {
         "tier": "Platinum III",
@@ -6571,7 +6637,7 @@
       {
         "tier": "Diamond I",
         "division": 1,
-        "min": 845,
+        "min": 844,
         "max": 867
       },
       {
@@ -6584,7 +6650,7 @@
         "tier": "Diamond I",
         "division": 3,
         "min": 892,
-        "max": 904
+        "max": 903
       },
       {
         "tier": "Diamond II",
@@ -6601,8 +6667,8 @@
       {
         "tier": "Diamond II",
         "division": 2,
-        "min": 952,
-        "max": 952
+        "min": 948,
+        "max": 970
       },
       {
         "tier": "Diamond II",
@@ -6619,14 +6685,14 @@
       {
         "tier": "Diamond III",
         "division": 1,
-        "min": 1005,
+        "min": 1004,
         "max": 1027
       },
       {
         "tier": "Diamond III",
         "division": 2,
         "min": 1028,
-        "max": 1050
+        "max": 1051
       },
       {
         "tier": "Diamond III",
@@ -6644,13 +6710,13 @@
         "tier": "Champion I",
         "division": 1,
         "min": 1095,
-        "max": 1126
+        "max": 1125
       },
       {
         "tier": "Champion I",
         "division": 2,
         "min": 1128,
-        "max": 1151
+        "max": 1156
       },
       {
         "tier": "Champion I",
@@ -6668,7 +6734,7 @@
         "tier": "Champion II",
         "division": 1,
         "min": 1215,
-        "max": 1236
+        "max": 1244
       },
       {
         "tier": "Champion II",
@@ -6698,7 +6764,7 @@
         "tier": "Champion III",
         "division": 2,
         "min": 1369,
-        "max": 1392
+        "max": 1383
       },
       {
         "tier": "Champion III",
@@ -6721,7 +6787,7 @@
       {
         "tier": "Grand Champion I",
         "division": 2,
-        "min": 1498,
+        "min": 1499,
         "max": 1528
       },
       {
@@ -6740,7 +6806,7 @@
         "tier": "Grand Champion II",
         "division": 1,
         "min": 1600,
-        "max": 1634
+        "max": 1635
       },
       {
         "tier": "Grand Champion II",
@@ -6757,20 +6823,20 @@
       {
         "tier": "Grand Champion III",
         "division": 0,
-        "min": 1702,
+        "min": 1705,
         "max": 1738
       },
       {
         "tier": "Grand Champion III",
         "division": 1,
         "min": 1744,
-        "max": 1782
+        "max": 1784
       },
       {
         "tier": "Grand Champion III",
         "division": 2,
         "min": 1788,
-        "max": 1806
+        "max": 1816
       },
       {
         "tier": "Grand Champion III",
@@ -6781,11 +6847,17 @@
       {
         "tier": "Supersonic Legend",
         "division": 0,
-        "min": 1891,
+        "min": 1879,
         "max": 1891
       }
     ],
     "27": [
+      {
+        "tier": "Bronze I",
+        "division": 0,
+        "min": 21,
+        "max": 21
+      },
       {
         "tier": "Bronze I",
         "division": 1,
@@ -6813,8 +6885,8 @@
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 242,
-        "max": 254
+        "min": 252,
+        "max": 256
       },
       {
         "tier": "Bronze II",
@@ -6831,13 +6903,13 @@
       {
         "tier": "Bronze III",
         "division": 1,
-        "min": 287,
+        "min": 283,
         "max": 297
       },
       {
         "tier": "Bronze III",
         "division": 2,
-        "min": 300,
+        "min": 301,
         "max": 313
       },
       {
@@ -6849,7 +6921,7 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 341,
+        "min": 337,
         "max": 347
       },
       {
@@ -6867,7 +6939,7 @@
       {
         "tier": "Silver II",
         "division": 0,
-        "min": 376,
+        "min": 375,
         "max": 378
       },
       {
@@ -6891,25 +6963,25 @@
       {
         "tier": "Silver III",
         "division": 0,
-        "min": 427,
-        "max": 430
+        "min": 421,
+        "max": 431
       },
       {
         "tier": "Silver III",
         "division": 1,
-        "min": 438,
+        "min": 436,
         "max": 447
       },
       {
         "tier": "Silver III",
         "division": 2,
-        "min": 449,
-        "max": 460
+        "min": 448,
+        "max": 461
       },
       {
         "tier": "Silver III",
         "division": 3,
-        "min": 462,
+        "min": 463,
         "max": 474
       },
       {
@@ -6921,7 +6993,7 @@
       {
         "tier": "Gold I",
         "division": 1,
-        "min": 481,
+        "min": 479,
         "max": 497
       },
       {
@@ -6933,14 +7005,14 @@
       {
         "tier": "Gold I",
         "division": 3,
-        "min": 523,
+        "min": 522,
         "max": 534
       },
       {
         "tier": "Gold II",
         "division": 0,
-        "min": 522,
-        "max": 529
+        "min": 521,
+        "max": 531
       },
       {
         "tier": "Gold II",
@@ -7101,7 +7173,7 @@
       {
         "tier": "Diamond II",
         "division": 3,
-        "min": 862,
+        "min": 863,
         "max": 874
       },
       {
@@ -7113,14 +7185,14 @@
       {
         "tier": "Diamond III",
         "division": 1,
-        "min": 880,
+        "min": 879,
         "max": 897
       },
       {
         "tier": "Diamond III",
         "division": 2,
         "min": 898,
-        "max": 909
+        "max": 912
       },
       {
         "tier": "Diamond III",
@@ -7132,12 +7204,12 @@
         "tier": "Champion I",
         "division": 0,
         "min": 922,
-        "max": 932
+        "max": 931
       },
       {
         "tier": "Champion I",
         "division": 1,
-        "min": 936,
+        "min": 935,
         "max": 947
       },
       {
@@ -7149,7 +7221,7 @@
       {
         "tier": "Champion I",
         "division": 3,
-        "min": 962,
+        "min": 963,
         "max": 969
       },
       {
@@ -7162,7 +7234,7 @@
         "tier": "Champion II",
         "division": 1,
         "min": 979,
-        "max": 996
+        "max": 997
       },
       {
         "tier": "Champion II",
@@ -7185,7 +7257,7 @@
       {
         "tier": "Champion III",
         "division": 1,
-        "min": 1041,
+        "min": 1039,
         "max": 1056
       },
       {
@@ -7222,7 +7294,7 @@
         "tier": "Grand Champion I",
         "division": 3,
         "min": 1137,
-        "max": 1150
+        "max": 1148
       },
       {
         "tier": "Grand Champion II",
@@ -7240,30 +7312,30 @@
         "tier": "Grand Champion II",
         "division": 2,
         "min": 1178,
-        "max": 1189
+        "max": 1184
       },
       {
         "tier": "Grand Champion II",
         "division": 3,
         "min": 1197,
-        "max": 1197
+        "max": 1207
       },
       {
         "tier": "Grand Champion III",
         "division": 0,
-        "min": 1216,
+        "min": 1206,
         "max": 1219
       },
       {
         "tier": "Grand Champion III",
         "division": 1,
         "min": 1224,
-        "max": 1234
+        "max": 1233
       },
       {
         "tier": "Grand Champion III",
         "division": 2,
-        "min": 1255,
+        "min": 1240,
         "max": 1255
       },
       {
@@ -7276,21 +7348,39 @@
         "tier": "Supersonic Legend",
         "division": 0,
         "min": 1276,
-        "max": 1282
+        "max": 1276
       }
     ],
     "28": [
       {
         "tier": "Bronze I",
+        "division": 0,
+        "min": 96,
+        "max": 96
+      },
+      {
+        "tier": "Bronze I",
         "division": 3,
-        "min": 144,
-        "max": 144
+        "min": 142,
+        "max": 151
+      },
+      {
+        "tier": "Bronze II",
+        "division": 0,
+        "min": 157,
+        "max": 157
       },
       {
         "tier": "Bronze II",
         "division": 1,
-        "min": 167,
-        "max": 167
+        "min": 165,
+        "max": 177
+      },
+      {
+        "tier": "Bronze II",
+        "division": 2,
+        "min": 184,
+        "max": 191
       },
       {
         "tier": "Bronze II",
@@ -7300,14 +7390,20 @@
       },
       {
         "tier": "Bronze III",
+        "division": 0,
+        "min": 217,
+        "max": 217
+      },
+      {
+        "tier": "Bronze III",
         "division": 1,
-        "min": 232,
-        "max": 235
+        "min": 225,
+        "max": 236
       },
       {
         "tier": "Bronze III",
         "division": 2,
-        "min": 240,
+        "min": 238,
         "max": 255
       },
       {
@@ -7319,13 +7415,13 @@
       {
         "tier": "Silver I",
         "division": 0,
-        "min": 276,
+        "min": 275,
         "max": 278
       },
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 282,
+        "min": 284,
         "max": 297
       },
       {
@@ -7343,14 +7439,14 @@
       {
         "tier": "Silver II",
         "division": 0,
-        "min": 336,
+        "min": 335,
         "max": 338
       },
       {
         "tier": "Silver II",
         "division": 1,
         "min": 344,
-        "max": 355
+        "max": 357
       },
       {
         "tier": "Silver II",
@@ -7368,12 +7464,12 @@
         "tier": "Silver III",
         "division": 0,
         "min": 395,
-        "max": 398
+        "max": 399
       },
       {
         "tier": "Silver III",
         "division": 1,
-        "min": 402,
+        "min": 404,
         "max": 417
       },
       {
@@ -7397,7 +7493,7 @@
       {
         "tier": "Gold I",
         "division": 1,
-        "min": 463,
+        "min": 462,
         "max": 477
       },
       {
@@ -7421,7 +7517,7 @@
       {
         "tier": "Gold II",
         "division": 1,
-        "min": 520,
+        "min": 519,
         "max": 537
       },
       {
@@ -7445,7 +7541,7 @@
       {
         "tier": "Gold III",
         "division": 1,
-        "min": 580,
+        "min": 579,
         "max": 597
       },
       {
@@ -7542,7 +7638,7 @@
         "tier": "Diamond I",
         "division": 1,
         "min": 819,
-        "max": 835
+        "max": 837
       },
       {
         "tier": "Diamond I",
@@ -7560,7 +7656,7 @@
         "tier": "Diamond II",
         "division": 0,
         "min": 875,
-        "max": 879
+        "max": 878
       },
       {
         "tier": "Diamond II",
@@ -7571,8 +7667,8 @@
       {
         "tier": "Diamond II",
         "division": 2,
-        "min": 899,
-        "max": 910
+        "min": 898,
+        "max": 914
       },
       {
         "tier": "Diamond II",
@@ -7596,12 +7692,12 @@
         "tier": "Diamond III",
         "division": 2,
         "min": 958,
-        "max": 974
+        "max": 975
       },
       {
         "tier": "Diamond III",
         "division": 3,
-        "min": 978,
+        "min": 977,
         "max": 993
       },
       {
@@ -7620,7 +7716,7 @@
         "tier": "Champion I",
         "division": 2,
         "min": 1018,
-        "max": 1035
+        "max": 1036
       },
       {
         "tier": "Champion I",
@@ -7637,8 +7733,8 @@
       {
         "tier": "Champion II",
         "division": 1,
-        "min": 1075,
-        "max": 1075
+        "min": 1062,
+        "max": 1077
       },
       {
         "tier": "Champion II",
@@ -7649,7 +7745,7 @@
       {
         "tier": "Champion II",
         "division": 3,
-        "min": 1098,
+        "min": 1097,
         "max": 1109
       },
       {
@@ -7661,7 +7757,7 @@
       {
         "tier": "Champion III",
         "division": 1,
-        "min": 1125,
+        "min": 1124,
         "max": 1142
       },
       {
@@ -7692,7 +7788,7 @@
         "tier": "Grand Champion I",
         "division": 2,
         "min": 1230,
-        "max": 1245
+        "max": 1246
       },
       {
         "tier": "Grand Champion I",
@@ -7740,19 +7836,19 @@
         "tier": "Grand Champion III",
         "division": 2,
         "min": 1398,
-        "max": 1416
+        "max": 1423
       },
       {
         "tier": "Grand Champion III",
         "division": 3,
         "min": 1430,
-        "max": 1433
+        "max": 1455
       },
       {
         "tier": "Supersonic Legend",
         "division": 0,
         "min": 1455,
-        "max": 1459
+        "max": 1463
       }
     ],
     "29": [
@@ -7765,13 +7861,13 @@
       {
         "tier": "Bronze I",
         "division": 1,
-        "min": 126,
+        "min": 125,
         "max": 136
       },
       {
         "tier": "Bronze I",
         "division": 2,
-        "min": 144,
+        "min": 138,
         "max": 156
       },
       {
@@ -7789,19 +7885,19 @@
       {
         "tier": "Bronze II",
         "division": 1,
-        "min": 183,
+        "min": 182,
         "max": 197
       },
       {
         "tier": "Bronze II",
         "division": 2,
         "min": 200,
-        "max": 214
+        "max": 213
       },
       {
         "tier": "Bronze II",
         "division": 3,
-        "min": 221,
+        "min": 223,
         "max": 234
       },
       {
@@ -7837,31 +7933,31 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 303,
+        "min": 300,
         "max": 317
       },
       {
         "tier": "Silver I",
         "division": 2,
         "min": 319,
-        "max": 336
+        "max": 335
       },
       {
         "tier": "Silver I",
         "division": 3,
-        "min": 342,
+        "min": 341,
         "max": 354
       },
       {
         "tier": "Silver II",
         "division": 0,
-        "min": 341,
-        "max": 346
+        "min": 344,
+        "max": 347
       },
       {
         "tier": "Silver II",
         "division": 1,
-        "min": 358,
+        "min": 356,
         "max": 367
       },
       {
@@ -7885,7 +7981,7 @@
       {
         "tier": "Silver III",
         "division": 1,
-        "min": 407,
+        "min": 403,
         "max": 417
       },
       {
@@ -7933,14 +8029,14 @@
       {
         "tier": "Gold II",
         "division": 1,
-        "min": 500,
+        "min": 499,
         "max": 517
       },
       {
         "tier": "Gold II",
         "division": 2,
         "min": 518,
-        "max": 535
+        "max": 536
       },
       {
         "tier": "Gold II",
@@ -7952,12 +8048,12 @@
         "tier": "Gold III",
         "division": 0,
         "min": 541,
-        "max": 550
+        "max": 549
       },
       {
         "tier": "Gold III",
         "division": 1,
-        "min": 556,
+        "min": 555,
         "max": 567
       },
       {
@@ -7981,7 +8077,7 @@
       {
         "tier": "Platinum I",
         "division": 1,
-        "min": 600,
+        "min": 599,
         "max": 617
       },
       {
@@ -8036,7 +8132,7 @@
         "tier": "Platinum III",
         "division": 2,
         "min": 718,
-        "max": 735
+        "max": 736
       },
       {
         "tier": "Platinum III",
@@ -8053,7 +8149,7 @@
       {
         "tier": "Diamond I",
         "division": 1,
-        "min": 756,
+        "min": 755,
         "max": 767
       },
       {
@@ -8077,14 +8173,14 @@
       {
         "tier": "Diamond II",
         "division": 1,
-        "min": 800,
+        "min": 799,
         "max": 817
       },
       {
         "tier": "Diamond II",
         "division": 2,
         "min": 818,
-        "max": 830
+        "max": 835
       },
       {
         "tier": "Diamond II",
@@ -8101,7 +8197,7 @@
       {
         "tier": "Diamond III",
         "division": 1,
-        "min": 856,
+        "min": 855,
         "max": 867
       },
       {
@@ -8186,7 +8282,7 @@
         "tier": "Champion III",
         "division": 3,
         "min": 1037,
-        "max": 1049
+        "max": 1046
       },
       {
         "tier": "Grand Champion I",
@@ -8198,7 +8294,7 @@
         "tier": "Grand Champion I",
         "division": 1,
         "min": 1060,
-        "max": 1070
+        "max": 1077
       },
       {
         "tier": "Grand Champion I",
@@ -8228,7 +8324,7 @@
         "tier": "Grand Champion II",
         "division": 2,
         "min": 1138,
-        "max": 1146
+        "max": 1154
       },
       {
         "tier": "Grand Champion II",
@@ -8239,7 +8335,7 @@
       {
         "tier": "Grand Champion III",
         "division": 0,
-        "min": 1176,
+        "min": 1168,
         "max": 1177
       },
       {
@@ -8257,8 +8353,8 @@
       {
         "tier": "Grand Champion III",
         "division": 3,
-        "min": 1223,
-        "max": 1223
+        "min": 1218,
+        "max": 1222
       },
       {
         "tier": "Supersonic Legend",
@@ -8288,15 +8384,21 @@
       },
       {
         "tier": "Bronze II",
+        "division": 0,
+        "min": 216,
+        "max": 216
+      },
+      {
+        "tier": "Bronze II",
         "division": 1,
-        "min": 234,
+        "min": 219,
         "max": 237
       },
       {
         "tier": "Bronze II",
         "division": 2,
         "min": 238,
-        "max": 238
+        "max": 255
       },
       {
         "tier": "Bronze II",
@@ -8349,7 +8451,7 @@
       {
         "tier": "Silver II",
         "division": 0,
-        "min": 377,
+        "min": 375,
         "max": 378
       },
       {
@@ -8373,8 +8475,8 @@
       {
         "tier": "Silver III",
         "division": 0,
-        "min": 430,
-        "max": 430
+        "min": 424,
+        "max": 431
       },
       {
         "tier": "Silver III",
@@ -8403,7 +8505,7 @@
       {
         "tier": "Gold I",
         "division": 1,
-        "min": 481,
+        "min": 479,
         "max": 497
       },
       {
@@ -8422,7 +8524,7 @@
         "tier": "Gold II",
         "division": 0,
         "min": 521,
-        "max": 529
+        "max": 531
       },
       {
         "tier": "Gold II",
@@ -8433,8 +8535,8 @@
       {
         "tier": "Gold II",
         "division": 2,
-        "min": 549,
-        "max": 560
+        "min": 548,
+        "max": 561
       },
       {
         "tier": "Gold II",
@@ -8482,7 +8584,7 @@
         "tier": "Platinum I",
         "division": 2,
         "min": 648,
-        "max": 660
+        "max": 661
       },
       {
         "tier": "Platinum I",
@@ -8505,7 +8607,7 @@
       {
         "tier": "Platinum II",
         "division": 2,
-        "min": 699,
+        "min": 698,
         "max": 716
       },
       {
@@ -8553,8 +8655,8 @@
       {
         "tier": "Diamond I",
         "division": 2,
-        "min": 809,
-        "max": 810
+        "min": 798,
+        "max": 815
       },
       {
         "tier": "Diamond I",
@@ -8566,7 +8668,7 @@
         "tier": "Diamond II",
         "division": 0,
         "min": 821,
-        "max": 829
+        "max": 830
       },
       {
         "tier": "Diamond II",
@@ -8590,7 +8692,7 @@
         "tier": "Diamond III",
         "division": 0,
         "min": 875,
-        "max": 879
+        "max": 878
       },
       {
         "tier": "Diamond III",
@@ -8602,7 +8704,7 @@
         "tier": "Diamond III",
         "division": 2,
         "min": 898,
-        "max": 904
+        "max": 909
       },
       {
         "tier": "Diamond III",
@@ -8614,19 +8716,19 @@
         "tier": "Champion I",
         "division": 0,
         "min": 921,
-        "max": 930
+        "max": 929
       },
       {
         "tier": "Champion I",
         "division": 1,
-        "min": 936,
+        "min": 935,
         "max": 947
       },
       {
         "tier": "Champion I",
         "division": 2,
         "min": 948,
-        "max": 960
+        "max": 961
       },
       {
         "tier": "Champion I",
@@ -8638,7 +8740,7 @@
         "tier": "Champion II",
         "division": 0,
         "min": 975,
-        "max": 979
+        "max": 978
       },
       {
         "tier": "Champion II",
@@ -8650,7 +8752,7 @@
         "tier": "Champion II",
         "division": 2,
         "min": 999,
-        "max": 999
+        "max": 1006
       },
       {
         "tier": "Champion II",
@@ -8667,7 +8769,7 @@
       {
         "tier": "Champion III",
         "division": 1,
-        "min": 1041,
+        "min": 1039,
         "max": 1056
       },
       {
@@ -8709,7 +8811,7 @@
       {
         "tier": "Grand Champion II",
         "division": 0,
-        "min": 1146,
+        "min": 1142,
         "max": 1158
       },
       {
@@ -8721,14 +8823,14 @@
       {
         "tier": "Grand Champion II",
         "division": 2,
-        "min": 1180,
+        "min": 1178,
         "max": 1191
       },
       {
         "tier": "Grand Champion II",
         "division": 3,
         "min": 1197,
-        "max": 1203
+        "max": 1208
       },
       {
         "tier": "Grand Champion III",
@@ -8745,8 +8847,8 @@
       {
         "tier": "Grand Champion III",
         "division": 2,
-        "min": 1247,
-        "max": 1247
+        "min": 1239,
+        "max": 1255
       },
       {
         "tier": "Grand Champion III",
@@ -8757,58 +8859,58 @@
       {
         "tier": "Supersonic Legend",
         "division": 0,
-        "min": 1279,
-        "max": 1279
+        "min": 1277,
+        "max": 1285
       }
     ],
     "34": [
       {
         "tier": "Bronze I",
         "division": 0,
-        "min": 114,
-        "max": 115
+        "min": 39,
+        "max": 116
       },
       {
         "tier": "Bronze I",
         "division": 1,
-        "min": 122,
-        "max": 133
+        "min": 119,
+        "max": 136
       },
       {
         "tier": "Bronze I",
         "division": 2,
-        "min": 140,
+        "min": 139,
         "max": 154
       },
       {
         "tier": "Bronze I",
         "division": 3,
-        "min": 158,
+        "min": 157,
         "max": 160
       },
       {
         "tier": "Bronze II",
         "division": 0,
         "min": 161,
-        "max": 176
+        "max": 178
       },
       {
         "tier": "Bronze II",
         "division": 1,
-        "min": 182,
-        "max": 196
+        "min": 181,
+        "max": 195
       },
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 200,
+        "min": 201,
         "max": 213
       },
       {
         "tier": "Bronze II",
         "division": 3,
         "min": 217,
-        "max": 218
+        "max": 220
       },
       {
         "tier": "Bronze III",
@@ -8825,8 +8927,8 @@
       {
         "tier": "Bronze III",
         "division": 2,
-        "min": 260,
-        "max": 275
+        "min": 259,
+        "max": 276
       },
       {
         "tier": "Bronze III",
@@ -8837,14 +8939,14 @@
       {
         "tier": "Silver I",
         "division": 0,
-        "min": 282,
-        "max": 297
+        "min": 281,
+        "max": 296
       },
       {
         "tier": "Silver I",
         "division": 1,
         "min": 300,
-        "max": 317
+        "max": 315
       },
       {
         "tier": "Silver I",
@@ -8856,7 +8958,7 @@
         "tier": "Silver I",
         "division": 3,
         "min": 337,
-        "max": 342
+        "max": 340
       },
       {
         "tier": "Silver II",
@@ -8868,12 +8970,12 @@
         "tier": "Silver II",
         "division": 1,
         "min": 360,
-        "max": 375
+        "max": 376
       },
       {
         "tier": "Silver II",
         "division": 2,
-        "min": 379,
+        "min": 378,
         "max": 396
       },
       {
@@ -8891,7 +8993,7 @@
       {
         "tier": "Silver III",
         "division": 1,
-        "min": 420,
+        "min": 419,
         "max": 437
       },
       {
@@ -8910,13 +9012,13 @@
         "tier": "Gold I",
         "division": 0,
         "min": 461,
-        "max": 477
+        "max": 478
       },
       {
         "tier": "Gold I",
         "division": 1,
         "min": 479,
-        "max": 496
+        "max": 497
       },
       {
         "tier": "Gold I",
@@ -8958,7 +9060,7 @@
         "tier": "Gold III",
         "division": 0,
         "min": 581,
-        "max": 598
+        "max": 597
       },
       {
         "tier": "Gold III",
@@ -9006,13 +9108,13 @@
         "tier": "Platinum II",
         "division": 0,
         "min": 701,
-        "max": 717
+        "max": 716
       },
       {
         "tier": "Platinum II",
         "division": 1,
         "min": 719,
-        "max": 737
+        "max": 736
       },
       {
         "tier": "Platinum II",
@@ -9090,7 +9192,7 @@
         "tier": "Diamond II",
         "division": 2,
         "min": 952,
-        "max": 966
+        "max": 967
       },
       {
         "tier": "Diamond II",
@@ -9113,7 +9215,7 @@
       {
         "tier": "Diamond III",
         "division": 2,
-        "min": 1034,
+        "min": 1035,
         "max": 1047
       },
       {
@@ -9125,14 +9227,14 @@
       {
         "tier": "Champion I",
         "division": 0,
-        "min": 1075,
-        "max": 1091
+        "min": 1063,
+        "max": 1089
       },
       {
         "tier": "Champion I",
         "division": 1,
         "min": 1096,
-        "max": 1126
+        "max": 1127
       },
       {
         "tier": "Champion I",
@@ -9179,7 +9281,7 @@
       {
         "tier": "Champion III",
         "division": 1,
-        "min": 1339,
+        "min": 1338,
         "max": 1367
       },
       {
@@ -9216,7 +9318,7 @@
         "tier": "Grand Champion I",
         "division": 3,
         "min": 1537,
-        "max": 1559
+        "max": 1560
       },
       {
         "tier": "Grand Champion II",
@@ -9269,22 +9371,22 @@
       {
         "tier": "Supersonic Legend",
         "division": 0,
-        "min": 1876,
-        "max": 1933
+        "min": 1861,
+        "max": 1960
       }
     ],
     "61": [
       {
         "tier": "Bronze I",
         "division": 0,
-        "min": 30,
+        "min": 100,
         "max": 100
       },
       {
         "tier": "Bronze I",
         "division": 1,
         "min": 120,
-        "max": 123
+        "max": 120
       },
       {
         "tier": "Bronze I",
@@ -9296,12 +9398,12 @@
         "tier": "Bronze I",
         "division": 3,
         "min": 160,
-        "max": 160
+        "max": 173
       },
       {
         "tier": "Bronze II",
         "division": 0,
-        "min": 178,
+        "min": 176,
         "max": 178
       },
       {
@@ -9313,7 +9415,7 @@
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 200,
+        "min": 199,
         "max": 207
       },
       {
@@ -9344,7 +9446,7 @@
         "tier": "Bronze III",
         "division": 3,
         "min": 280,
-        "max": 293
+        "max": 280
       },
       {
         "tier": "Silver I",
@@ -9379,13 +9481,13 @@
       {
         "tier": "Silver II",
         "division": 1,
-        "min": 362,
+        "min": 366,
         "max": 377
       },
       {
         "tier": "Silver II",
         "division": 2,
-        "min": 379,
+        "min": 378,
         "max": 395
       },
       {
@@ -9428,7 +9530,7 @@
         "tier": "Gold I",
         "division": 1,
         "min": 480,
-        "max": 497
+        "max": 496
       },
       {
         "tier": "Gold I",
@@ -9729,7 +9831,7 @@
       {
         "tier": "Bronze I",
         "division": 2,
-        "min": 144,
+        "min": 138,
         "max": 155
       },
       {
@@ -9753,7 +9855,7 @@
       {
         "tier": "Bronze II",
         "division": 2,
-        "min": 200,
+        "min": 198,
         "max": 216
       },
       {
@@ -9771,7 +9873,7 @@
       {
         "tier": "Bronze III",
         "division": 1,
-        "min": 240,
+        "min": 239,
         "max": 257
       },
       {
@@ -9795,7 +9897,7 @@
       {
         "tier": "Silver I",
         "division": 1,
-        "min": 300,
+        "min": 299,
         "max": 317
       },
       {
@@ -9819,7 +9921,7 @@
       {
         "tier": "Silver II",
         "division": 1,
-        "min": 360,
+        "min": 359,
         "max": 377
       },
       {
@@ -9958,12 +10060,12 @@
         "tier": "Platinum II",
         "division": 0,
         "min": 675,
-        "max": 679
+        "max": 678
       },
       {
         "tier": "Platinum II",
         "division": 1,
-        "min": 680,
+        "min": 679,
         "max": 697
       },
       {
@@ -9994,7 +10096,7 @@
         "tier": "Platinum III",
         "division": 2,
         "min": 758,
-        "max": 775
+        "max": 776
       },
       {
         "tier": "Platinum III",
@@ -10018,7 +10120,7 @@
         "tier": "Diamond I",
         "division": 2,
         "min": 818,
-        "max": 833
+        "max": 834
       },
       {
         "tier": "Diamond I",
@@ -10035,14 +10137,14 @@
       {
         "tier": "Diamond II",
         "division": 1,
-        "min": 861,
-        "max": 875
+        "min": 860,
+        "max": 877
       },
       {
         "tier": "Diamond II",
         "division": 2,
         "min": 878,
-        "max": 891
+        "max": 894
       },
       {
         "tier": "Diamond II",
@@ -10059,7 +10161,7 @@
       {
         "tier": "Diamond III",
         "division": 1,
-        "min": 916,
+        "min": 915,
         "max": 927
       },
       {
@@ -10089,7 +10191,7 @@
       {
         "tier": "Champion I",
         "division": 2,
-        "min": 980,
+        "min": 978,
         "max": 995
       },
       {
@@ -10102,7 +10204,7 @@
         "tier": "Champion II",
         "division": 0,
         "min": 1015,
-        "max": 1019
+        "max": 1018
       },
       {
         "tier": "Champion II",
@@ -10137,7 +10239,7 @@
       {
         "tier": "Champion III",
         "division": 2,
-        "min": 1105,
+        "min": 1098,
         "max": 1115
       },
       {
@@ -10156,7 +10258,7 @@
         "tier": "Grand Champion I",
         "division": 1,
         "min": 1141,
-        "max": 1148
+        "max": 1149
       },
       {
         "tier": "Grand Champion I",
@@ -10186,7 +10288,7 @@
         "tier": "Grand Champion II",
         "division": 2,
         "min": 1218,
-        "max": 1232
+        "max": 1231
       },
       {
         "tier": "Grand Champion II",
@@ -10197,7 +10299,7 @@
       {
         "tier": "Grand Champion III",
         "division": 0,
-        "min": 1255,
+        "min": 1247,
         "max": 1258
       },
       {
@@ -10216,13 +10318,13 @@
         "tier": "Grand Champion III",
         "division": 3,
         "min": 1299,
-        "max": 1299
+        "max": 1302
       },
       {
         "tier": "Supersonic Legend",
         "division": 0,
-        "min": 1316,
-        "max": 1335
+        "min": 1315,
+        "max": 1355
       }
     ]
   }
